@@ -1,0 +1,29 @@
+# data (not committed)
+data/raw/*
+!data/raw/.gitkeep
+
+# outputs (generated, not committed)
+outputs/*
+!outputs/.gitkeep
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+
+# secrets / local config
+.env
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# data file wherever it is placed
+dataset.xlsx
